@@ -1,0 +1,5 @@
+path: C:/Users/Said_pro/Desktop/carwash-crm-said/edge-agent/dataset_classification
+train: train
+val: val
+nc: 3
+names: ['T1', 'T2', 'T3']

@@ -1,0 +1,8 @@
+opencv-python==4.10.0.84
+numpy==1.26.4
+httpx==0.28.1
+Pillow==11.1.0
+ultralytics==8.3.60
+paddlepaddle==2.6.1
+paddleocr==2.9.1
+face-recognition==1.3.0
